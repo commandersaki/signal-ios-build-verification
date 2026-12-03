@@ -1,0 +1,14 @@
+{
+ "a": "/var/folders/fv/xpmpsvgd6bvcmss7yc8sjth40000gn/T/tmp.pVlrYe0vYT/ref/signal-ios-8.39.1-2043.decrypted/Payload/Signal.app/Frameworks/GRDB_5DC4DB053_PackageProduct.framework/GRDB_5DC4DB053_PackageProduct",
+ "b": "/Volumes/workspace/build.xcarchive/Products/Applications/Signal.app/Frameworks/GRDB_5DC4DB053_PackageProduct.framework/GRDB_5DC4DB053_PackageProduct",
+ "a_size_unsigned": 2333216,
+ "b_size_unsigned": 2333216,
+ "identical": false,
+ "differing_bytes": 2,
+ "by_region": {
+  "mach_header+load_commands": 2
+ },
+ "first_offset": {
+  "mach_header+load_commands": "0xcf9"
+ }
+}

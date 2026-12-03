@@ -1,0 +1,10 @@
+-- MobileCoinCore_50FF61D552B47778_PackageProduct
+__stubs: 520 stubs, 520 resolve identically; 1 differ in bytes, of which 1 still resolve to the same target
+__objc_stubs: 21 stubs, 21 resolve identically; 21 differ in bytes, of which 21 still resolve to the same target
+header: 18 differing bytes; 16 in LC_UUID; others at ['0xed9', '0xeda']
+__const words differing: 0, resolving to the same symbol through the GOT: 0
+-- SignalServiceKit
+__stubs: 2057 stubs, 2057 resolve identically; 1 differ in bytes, of which 1 still resolve to the same target
+__objc_stubs: 1017 stubs, 1017 resolve identically; 1017 differ in bytes, of which 1017 still resolve to the same target
+header: 18 differing bytes; 16 in LC_UUID; others at ['0x1069', '0x106a']
+__const words differing: 0, resolving to the same symbol through the GOT: 0

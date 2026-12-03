@@ -1,0 +1,86 @@
+{
+ "a": "versions/8.39.1.2043/out/ipa_vs_build/features/Signal_ref.json",
+ "b": "versions/8.39.1.2043/out/ipa_vs_build/features/Signal_cand.json",
+ "features": {
+  "__TEXT,__cstring": {
+   "a_count": 16551,
+   "b_count": 16551,
+   "common": 16551,
+   "similarity": 1.0,
+   "only_in_a": [],
+   "only_in_b": []
+  },
+  "__TEXT,__objc_classname": {
+   "a_count": 1072,
+   "b_count": 1072,
+   "common": 1072,
+   "similarity": 1.0,
+   "only_in_a": [],
+   "only_in_b": []
+  },
+  "__TEXT,__objc_methname": {
+   "a_count": 5835,
+   "b_count": 5835,
+   "common": 5835,
+   "similarity": 1.0,
+   "only_in_a": [],
+   "only_in_b": []
+  },
+  "__TEXT,__objc_methtype": {
+   "a_count": 548,
+   "b_count": 548,
+   "common": 548,
+   "similarity": 1.0,
+   "only_in_a": [],
+   "only_in_b": []
+  },
+  "__TEXT,__oslogstring": {
+   "a_count": 1,
+   "b_count": 1,
+   "common": 1,
+   "similarity": 1.0,
+   "only_in_a": [],
+   "only_in_b": []
+  },
+  "__TEXT,__swift5_reflstr": {
+   "a_count": 9871,
+   "b_count": 9871,
+   "common": 9871,
+   "similarity": 1.0,
+   "only_in_a": [],
+   "only_in_b": []
+  },
+  "exports": {
+   "a_count": 1,
+   "b_count": 1,
+   "common": 1,
+   "similarity": 1.0,
+   "only_in_a": [],
+   "only_in_b": []
+  },
+  "imports": {
+   "a_count": 8323,
+   "b_count": 8323,
+   "common": 8323,
+   "similarity": 1.0,
+   "only_in_a": [],
+   "only_in_b": []
+  },
+  "linked_libraries": {
+   "a_count": 100,
+   "b_count": 100,
+   "common": 100,
+   "similarity": 1.0,
+   "only_in_a": [],
+   "only_in_b": []
+  },
+  "section_sizes": {
+   "a_count": 44,
+   "b_count": 44,
+   "common": 44,
+   "similarity": 1.0,
+   "only_in_a": [],
+   "only_in_b": []
+  }
+ }
+}

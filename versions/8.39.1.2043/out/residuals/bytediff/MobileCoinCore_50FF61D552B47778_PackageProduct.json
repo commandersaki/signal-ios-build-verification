@@ -1,0 +1,18 @@
+{
+ "a": "/var/folders/fv/xpmpsvgd6bvcmss7yc8sjth40000gn/T/tmp.pVlrYe0vYT/ref/signal-ios-8.39.1-2043.decrypted/Payload/Signal.app/Frameworks/MobileCoinCore_50FF61D552B47778_PackageProduct.framework/MobileCoinCore_50FF61D552B47778_PackageProduct",
+ "b": "/Volumes/workspace/build.xcarchive/Products/Applications/Signal.app/Frameworks/MobileCoinCore_50FF61D552B47778_PackageProduct.framework/MobileCoinCore_50FF61D552B47778_PackageProduct",
+ "a_size_unsigned": 18327328,
+ "b_size_unsigned": 18327328,
+ "identical": false,
+ "differing_bytes": 40,
+ "by_region": {
+  "mach_header+load_commands": 18,
+  "__TEXT,__stubs": 1,
+  "__TEXT,__objc_stubs": 21
+ },
+ "first_offset": {
+  "mach_header+load_commands": "0xed9",
+  "__TEXT,__stubs": "0x86ba8d",
+  "__TEXT,__objc_stubs": "0x86c28d"
+ }
+}
