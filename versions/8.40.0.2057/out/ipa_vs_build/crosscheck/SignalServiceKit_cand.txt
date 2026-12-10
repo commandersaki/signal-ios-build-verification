@@ -1,0 +1,7 @@
+OK       __TEXT,__cstring             ours=  13211 segedit=  13211 only_ours=0 only_segedit=0
+OK       __TEXT,__objc_classname      ours=   1113 segedit=   1113 only_ours=0 only_segedit=0
+OK       __TEXT,__objc_methname       ours=   4334 segedit=   4334 only_ours=0 only_segedit=0
+OK       __TEXT,__objc_methtype       ours=    297 segedit=    297 only_ours=0 only_segedit=0
+OK       __TEXT,__swift5_reflstr      ours=  10654 segedit=  10654 only_ours=0 only_segedit=0
+OK       __TEXT,__oslogstring         ours=      0 segedit=absent (error: /Applications/Xcode.app/Contents/Developer/Toolchains)
+RESULT: PASS

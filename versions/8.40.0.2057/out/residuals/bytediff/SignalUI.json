@@ -1,0 +1,14 @@
+{
+ "a": "/var/folders/fv/xpmpsvgd6bvcmss7yc8sjth40000gn/T/tmp.Vxm5xAvZj7/ref/signal-ios-8.40.0-2057.decrypted/Payload/Signal.app/Frameworks/SignalUI.framework/SignalUI",
+ "b": "/Volumes/workspace/build.xcarchive/Products/Applications/Signal.app/Frameworks/SignalUI.framework/SignalUI",
+ "a_size_unsigned": 6547304,
+ "b_size_unsigned": 6547304,
+ "identical": false,
+ "differing_bytes": 2,
+ "by_region": {
+  "mach_header+load_commands": 2
+ },
+ "first_offset": {
+  "mach_header+load_commands": "0xe89"
+ }
+}

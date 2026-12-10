@@ -1,0 +1,9 @@
+PlugIns/SignalShareExtension.appex/Assets.car: renditions ref=2631 cand=2631; same identity=2631; identical=2631; digest differs=0; ref-only=0; cand-only=0
+   ref-only renditions without a same-name/type/idiom/scale/size counterpart: 0
+   cand-only renditions without a counterpart: 0 []
+PlugIns/SignalNSE.appex/Assets.car: renditions ref=8 cand=8; same identity=8; identical=8; digest differs=0; ref-only=0; cand-only=0
+   ref-only renditions without a same-name/type/idiom/scale/size counterpart: 0
+   cand-only renditions without a counterpart: 0 []
+Assets.car: renditions ref=2993 cand=2993; same identity=2921; identical=2921; digest differs=0; ref-only=72; cand-only=72
+   ref-only renditions without a same-name/type/idiom/scale/size counterpart: 0
+   cand-only renditions without a counterpart: 0 []

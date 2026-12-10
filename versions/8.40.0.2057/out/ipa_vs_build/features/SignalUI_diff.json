@@ -1,0 +1,86 @@
+{
+ "a": "versions/8.40.0.2057/out/ipa_vs_build/features/SignalUI_ref.json",
+ "b": "versions/8.40.0.2057/out/ipa_vs_build/features/SignalUI_cand.json",
+ "features": {
+  "__TEXT,__cstring": {
+   "a_count": 6146,
+   "b_count": 6146,
+   "common": 6146,
+   "similarity": 1.0,
+   "only_in_a": [],
+   "only_in_b": []
+  },
+  "__TEXT,__objc_classname": {
+   "a_count": 371,
+   "b_count": 371,
+   "common": 371,
+   "similarity": 1.0,
+   "only_in_a": [],
+   "only_in_b": []
+  },
+  "__TEXT,__objc_methname": {
+   "a_count": 3101,
+   "b_count": 3101,
+   "common": 3101,
+   "similarity": 1.0,
+   "only_in_a": [],
+   "only_in_b": []
+  },
+  "__TEXT,__objc_methtype": {
+   "a_count": 494,
+   "b_count": 494,
+   "common": 494,
+   "similarity": 1.0,
+   "only_in_a": [],
+   "only_in_b": []
+  },
+  "__TEXT,__oslogstring": {
+   "a_count": 1,
+   "b_count": 1,
+   "common": 1,
+   "similarity": 1.0,
+   "only_in_a": [],
+   "only_in_b": []
+  },
+  "__TEXT,__swift5_reflstr": {
+   "a_count": 5211,
+   "b_count": 5211,
+   "common": 5211,
+   "similarity": 1.0,
+   "only_in_a": [],
+   "only_in_b": []
+  },
+  "exports": {
+   "a_count": 30218,
+   "b_count": 30218,
+   "common": 30218,
+   "similarity": 1.0,
+   "only_in_a": [],
+   "only_in_b": []
+  },
+  "imports": {
+   "a_count": 675,
+   "b_count": 675,
+   "common": 675,
+   "similarity": 1.0,
+   "only_in_a": [],
+   "only_in_b": []
+  },
+  "linked_libraries": {
+   "a_count": 76,
+   "b_count": 76,
+   "common": 76,
+   "similarity": 1.0,
+   "only_in_a": [],
+   "only_in_b": []
+  },
+  "section_sizes": {
+   "a_count": 43,
+   "b_count": 43,
+   "common": 43,
+   "similarity": 1.0,
+   "only_in_a": [],
+   "only_in_b": []
+  }
+ }
+}
