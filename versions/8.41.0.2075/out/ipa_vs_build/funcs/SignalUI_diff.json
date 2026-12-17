@@ -1,0 +1,14 @@
+{
+ "a": "versions/8.41.0.2075/out/ipa_vs_build/funcs/SignalUI_ref.json",
+ "b": "versions/8.41.0.2075/out/ipa_vs_build/funcs/SignalUI_cand.json",
+ "a_functions": 18353,
+ "b_functions": 18353,
+ "matched_functions": 18353,
+ "a_insns": 890393,
+ "b_insns": 890393,
+ "matched_insns": 890393,
+ "func_match_pct_of_a": 100.0,
+ "insn_match_pct_of_a": 100.0,
+ "unmatched_in_a": [],
+ "unmatched_in_b": []
+}

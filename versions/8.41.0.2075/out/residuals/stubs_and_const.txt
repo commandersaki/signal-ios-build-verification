@@ -1,0 +1,10 @@
+-- SignalServiceKit
+__stubs: 2061 stubs, 2061 resolve identically; 1 differ in bytes, of which 1 still resolve to the same target
+__objc_stubs: 1021 stubs, 1021 resolve identically; 1021 differ in bytes, of which 1021 still resolve to the same target
+header: 18 differing bytes; 16 in LC_UUID; others at ['0x1069', '0x106a']
+__const words differing: 0, resolving to the same symbol through the GOT: 0
+-- SignalUI
+__stubs: 1843 stubs, 1843 resolve identically; 1 differ in bytes, of which 1 still resolve to the same target
+__objc_stubs: 1208 stubs, 1208 resolve identically; 1208 differ in bytes, of which 1208 still resolve to the same target
+header: 18 differing bytes; 16 in LC_UUID; others at ['0xe89', '0xe8a']
+__const words differing: 0, resolving to the same symbol through the GOT: 0
